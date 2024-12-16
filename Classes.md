@@ -4,7 +4,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 ## Atributos
 
-- id: int
+- id
 
 - nome
   
@@ -14,11 +14,105 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
  
 ## Operações
 
--autenticar
+- autenticar
 
--reservar
+- reservar
 
--consultarAvaliação
+- consultarAvaliação
 
--registar
+- registar
 
+
+
+### Hóspede
+
+- id
+
+- nome  
+
+- email
+ 
+- senha
+
+## Operações
+
+- autenticar
+
+- reservar
+
+- consultarAvaliação
+
+- registar
+
+- avaliarEstadia
+
+- consultarStatusReserva
+
+
+
+### Funcionário
+
+## Atributos
+
+- id
+
+- nome
+  
+- email
+ 
+- senha
+
+- cargo
+  
+- credenciais:
+ 
+## Operações
+
+- autenticar
+
+- reservar
+
+- consultarAvaliação
+
+- registar
+
+
+### Gestor
+
+## Atributos
+
+- id
+
+- nome
+  
+- email
+ 
+- senha
+
+- cargo
+  
+- credenciais:
+ 
+## Operações
+
+- autenticar
+
+- reservar
+
+- consultarAvaliação
+
+- registar
+
+-criarQuarto
+
+-removerQuarto
+
+-editarQuarto
+
+### Lista utilizadores
+
+
+
+
+
+[Diagrama classe.pdf](https://github.com/user-attachments/files/18158165/Diagrama.classe.pdf)
