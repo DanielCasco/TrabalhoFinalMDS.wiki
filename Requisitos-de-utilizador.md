@@ -1,4 +1,4 @@
-## Requisitos de utilizador
+###  Requisitos de utilizador
 
 Esta pagina descreve as ações que o sistema deve fornecer a cada tipo de utilizador.
 
@@ -19,16 +19,27 @@ Esta pagina descreve as ações que o sistema deve fornecer a cada tipo de utili
 -Consultar avaliações feitas pelos hóspedes.
 
 # 2. Funcionários do Hotel:
-Consultar a lista de quartos que precisam de manutenção.
-Registar realização de manutenções.
-Consultar e gerir reservas de quartos.
-Confirmar reservas feitas pelos hóspedes.
-Registar ocorrências.
-Consultar histórico de ocorrências 
-Consultar avaliações de hóspedes.
+
+-Consultar a lista de quartos que precisam de manutenção.
+
+-Registar realização de manutenções.
+
+-Consultar e gerir reservas de quartos.
+
+-Confirmar reservas feitas pelos hóspedes.
+
+-Registar ocorrências.
+
+-Consultar histórico de ocorrências. 
+
+-Consultar avaliações de hóspedes.
 
 # 3. Hóspedes:
-Realizar reservas de quartos.
-Consultar o status das suas reservas.
-Registar ocorrências.
-Registar avaliações após a estadia (até 1 mês após o checkout).
+
+-Realizar reservas de quartos.
+
+-Consultar o status das suas reservas.
+
+-Registar ocorrências.
+
+-Registar avaliações após a estadia (até 1 mês após o checkout).
