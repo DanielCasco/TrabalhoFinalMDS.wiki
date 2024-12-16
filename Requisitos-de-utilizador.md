@@ -1,4 +1,4 @@
-###  Requisitos de utilizador
+
 
 Esta pagina descreve as ações que o sistema deve fornecer a cada tipo de utilizador.
 
