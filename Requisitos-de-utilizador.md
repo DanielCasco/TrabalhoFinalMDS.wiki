@@ -3,7 +3,9 @@
 Esta pagina descreve as ações que o sistema deve fornecer a cada tipo de utilizador.
 
 1. Gestores
+
         Criar, editar e remover quartos, 
+
         Alterar as características dos quartos.
         Consultar e registar manutenções dos quartos.
         Confirmar reservas feitas pelos hóspedes.
