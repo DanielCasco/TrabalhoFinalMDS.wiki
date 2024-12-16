@@ -1,8 +1,8 @@
 Aqui descrevemos as classes definidas, indicando para cada uma delas os atributos e operações que lhes foram atribuidas. Descrevendo brevemente cada uma delas.
 
-### Utilizador
+## Utilizador
 
-## Atributos
+###  Atributos
 
 - id
 
@@ -12,7 +12,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
  
 - senha
  
-## Operações
+###  Operações
 
 - autenticar
 
