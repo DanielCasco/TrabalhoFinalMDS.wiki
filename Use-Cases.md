@@ -1,4 +1,6 @@
-Main actor: Gestor   
+Nesta página encontra-se os Use Cases identificados. Para simplicidade, estão separados pelo ator principal associado a cada caso apesar de certos casos poderem ser utilizados por mais que um tipo de utilizador. No fim da página encontra-se o diagrama dos ditos Use Cases.
+
+### Main actor: Gestor   
 
     Main Success Scenarios:  
     
@@ -44,7 +46,7 @@ Main actor: Gestor
 
             6-Sistema atualiza a lista dos quartos.
 
-Main actor: Funcinário   
+### Main actor: Funcinário   
 
     Main Success Scenarios:  
 
@@ -86,7 +88,7 @@ Main actor: Funcinário
 
             3-Sistema apresenta a lista de reservas.
 
-Main actor: Hóspedes  
+### Main actor: Hóspedes  
 
     Main Success Scenarios:   
         
@@ -147,4 +149,4 @@ Main actor: Hóspedes
                1-Sistema confirma reserva.
 
         
-[Use.Cases.pdf](https://github.com/user-attachments/files/18157842/Use.Cases.pdf)
+Diagrama de Use Cases: [Use.Cases.pdf](https://github.com/user-attachments/files/18157842/Use.Cases.pdf)
