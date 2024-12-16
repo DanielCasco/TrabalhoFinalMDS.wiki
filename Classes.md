@@ -103,13 +103,145 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 - registar
 
--criarQuarto
+- criarQuarto
 
--removerQuarto
+- removerQuarto
 
--editarQuarto
+- editarQuarto
+
+
 
 ### Lista utilizadores
+
+## Atributos
+
+- Utilizador
+
+
+### Reserva
+
+## Atributos
+
+- id: int 
+
+- dataInicio: 
+
+- dataFim: 
+
+- status: 
+
+- quartos: 
+
+- hóspedes: 
+
+
+### Quarto
+
+## Atributos
+
+- id:
+
+- capacidade:
+
+- numCamas:
+
+- tipoVista: 
+
+- cozinha: 
+
+- numBanheiros: 
+
+- varanda: 
+
+- manutenção:
+
+-disponível: 
+
+## operações
+
+- verificarDisponibilidade
+
+- sugerirQuarto
+
+
+
+### Lista de quartos
+
+## Atributos
+
+-Quarto
+
+
+
+### Manutenção
+
+## Atributos
+
+- id:
+
+- tipo: 
+
+- descrição: 
+
+- data: 
+
+- realizada:
+
+
+### Lista de manutenções
+
+## Atributos
+
+-Manutenção:
+
+
+### Estadia
+
+## Atributos
+
+- avaliação: 
+
+- ocorrencia:
+
+- prazo:
+
+## Operações
+
+- registrarOcorrencia
+
+### Avaliação
+
+## Atributos
+
+- id: 
+
+- comentário:
+
+
+### Lista de avaliações
+
+## Atributos
+
+-Avaliação: list
+
+
+
+### Ocorrencia
+
+## Atributos
+
+- id: 
+
+- descrição: 
+
+- data: 
+
+
+### Historico de ocorrencias
+
+## Atributos
+
+-Ocorrencia: 
 
 
 
