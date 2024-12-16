@@ -4,14 +4,19 @@ Esta pagina descreve as ações que o sistema deve fornecer a cada tipo de utili
 
 1. Gestores
 
-        Criar, editar e remover quartos, 
+Criar, editar e remover quartos. 
 
-        Alterar as características dos quartos.
-        Consultar e registar manutenções dos quartos.
-        Confirmar reservas feitas pelos hóspedes.
-        Registar ocorrências.
-        Visualizar histórico de ocorrências dos hóspedes.
-        Consultar avaliações feitas pelos hóspedes.
+Alterar as características dos quartos.
+
+Consultar e registar manutenções dos quartos.
+
+Confirmar reservas feitas pelos hóspedes.
+
+Registar ocorrências.
+
+Visualizar histórico de ocorrências dos hóspedes.
+
+Consultar avaliações feitas pelos hóspedes.
 2. Funcionários do Hotel:
         Consultar a lista de quartos que precisam de manutenção.
         Registar realização de manutenções.
