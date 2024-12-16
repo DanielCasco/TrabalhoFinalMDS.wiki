@@ -1,12 +1,12 @@
 ### Requisitos de sistema
 
-Nesta pagina descrevemos todos os
+Nesta pagina descrevemos todas as funcionalidades do sitema.
 
-# Requisitos de Sistema
+# Requisitos funcionais
 
-Criar, atualizar, consultar e apagar quartos.
+-Criar, atualizar, consultar e apagar quartos.
 
--Armazenamento e atualização de características dos quartos
+-Armazenamento e atualização de características dos quartos.
 
 -Consulta de estado de manutenção dos quartos.
 
@@ -41,10 +41,6 @@ Criar, atualizar, consultar e apagar quartos.
 -Hóspedes podem realizar reservas e registar avaliações.
 
 -Todos os utilizadores podem registar ocorrências.
-
--Envio de notificações para confirmação de reservas feitas por hóspedes.
-
--Alertas para avaliações pendentes.
 
 # Requisitos Não-Funcionais
 
