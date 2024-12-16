@@ -12,7 +12,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
  
 - senha
  
-###  Operações
+###   Operações
 
 - autenticar
 
@@ -24,7 +24,9 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 
 
-### Hóspede
+## Hóspede
+
+###  Atributos
 
 - id
 
@@ -34,7 +36,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
  
 - senha
 
-## Operações
+###  Operações
 
 - autenticar
 
@@ -50,9 +52,9 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 
 
-### Funcionário
+## Funcionário
 
-## Atributos
+###  Atributos
 
 - id
 
@@ -66,7 +68,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
   
 - credenciais:
  
-## Operações
+###  Operações
 
 - autenticar
 
@@ -77,9 +79,9 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 - registar
 
 
-### Gestor
+## Gestor
 
-## Atributos
+###  Atributos
 
 - id
 
@@ -93,7 +95,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
   
 - credenciais:
  
-## Operações
+###  Operações
 
 - autenticar
 
@@ -111,16 +113,16 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 
 
-### Lista utilizadores
+## Lista utilizadores
 
-## Atributos
+###  Atributos
 
 - Utilizador
 
 
-### Reserva
+## Reserva
 
-## Atributos
+###  Atributos
 
 - id: int 
 
@@ -135,9 +137,9 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 - hóspedes: 
 
 
-### Quarto
+## Quarto
 
-## Atributos
+###  Atributos
 
 - id:
 
@@ -157,7 +159,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 -disponível: 
 
-## operações
+###  operações
 
 - verificarDisponibilidade
 
@@ -165,17 +167,17 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 
 
-### Lista de quartos
+## Lista de quartos
 
-## Atributos
+###  Atributos
 
 -Quarto
 
 
 
-### Manutenção
+## Manutenção
 
-## Atributos
+###  Atributos
 
 - id:
 
@@ -188,16 +190,16 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 - realizada:
 
 
-### Lista de manutenções
+## Lista de manutenções
 
-## Atributos
+###  Atributos
 
 -Manutenção:
 
 
-### Estadia
+## Estadia
 
-## Atributos
+###  Atributos
 
 - avaliação: 
 
@@ -205,30 +207,30 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 - prazo:
 
-## Operações
+###  Operações
 
 - registrarOcorrencia
 
-### Avaliação
+## Avaliação
 
-## Atributos
+###  Atributos
 
 - id: 
 
 - comentário:
 
 
-### Lista de avaliações
+## Lista de avaliações
 
-## Atributos
+###  Atributos
 
 -Avaliação: list
 
 
 
-### Ocorrencia
+## Ocorrencia
 
-## Atributos
+###  Atributos
 
 - id: 
 
@@ -237,9 +239,9 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 - data: 
 
 
-### Historico de ocorrencias
+## Historico de ocorrencias
 
-## Atributos
+###  Atributos
 
 -Ocorrencia: 
 
