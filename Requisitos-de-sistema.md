@@ -1,4 +1,3 @@
-### Requisitos de sistema
 
 Nesta pagina descrevemos todas as funcionalidades do sitema.
 
