@@ -71,6 +71,6 @@ O diagrama de atividades garante que:
 * As avaliações sejam registadas pelo Hóspede dentro do prazo especificado.
 
 
-[UML activity diagram (1).pdf](https://github.com/user-attachments/files/18172614/UML.activity.diagram.1.pdf)
+[UML activity diagram (2).pdf](https://github.com/user-attachments/files/18172621/UML.activity.diagram.2.pdf)
 
 
