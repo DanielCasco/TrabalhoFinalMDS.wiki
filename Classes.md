@@ -4,47 +4,45 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 ###  Atributos
 
-- id
+- id: Identificador único do utilizador.
 
-- nome
+- nome: Nome do utilizador.
   
-- email
+- email: Endereço de e-mail.
  
-- senha
+- senha: Senha para acesso.
  
 ###   Operações
 
-- autenticar
+- autenticar: Valida as credenciais para permitir o acesso ao sistema.
 
-- reservar
+- reservar: Permite ao utilizador fazer uma reserva.
 
-- consultarAvaliação
+- consultarAvaliação: Exibe avaliações das estadias e o utilizador que a registou.
 
-- registar
+- registar: Regista novo utilizador.
 
 
 
 ## Hóspede
 
-###  Atributos
+- id: Identificador único do utilizador.
 
-- id
-
-- nome  
-
-- email
+- nome: Nome do utilizador.
+  
+- email: Endereço de e-mail.
  
-- senha
+- senha: Senha para acesso.
+ 
+###   Operações
 
-###  Operações
+- autenticar: Valida as credenciais para permitir o acesso ao sistema.
 
-- autenticar
+- reservar: Permite ao utilizador fazer uma reserva.
 
-- reservar
+- consultarAvaliação: Exibe avaliações das estadias e o utilizador que a registou.
 
-- consultarAvaliação
-
-- registar
+- registar: Regista novo utilizador.
 
 - avaliarEstadia
 
@@ -56,60 +54,62 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 ###  Atributos
 
-- id
+- id: Identificador único do utilizador.
 
-- nome
+- nome: Nome do utilizador.
   
-- email
+- email: Endereço de e-mail.
  
-- senha
-
-- cargo
-  
-- credenciais:
+- senha: Senha para acesso.
  
-###  Operações
+###   Operações
 
-- autenticar
+- autenticar: Valida as credenciais para permitir o acesso ao sistema.
 
-- reservar
+- reservar: Permite ao utilizador fazer uma reserva.
 
-- consultarAvaliação
+- consultarAvaliação: Exibe avaliações das estadias e o utilizador que a registou.
 
-- registar
+- registar: Regista novo utilizador.
+
+- confirmarReserva: Valida e confirma uma reserva feita por um hóspede
+
+- consultarManutenção: Permite visualizar manutenções registradas.
+
+- registarManutenção: Registra uma nova manutenção necessária para um quarto.
+
+- registarRealizada: Atualiza o status de uma manutenção para "realizada".
+
+- consultarOcorrencia: Exibe o histórico de ocorrências associadas a estadias ou a um hóspede.
 
 
 ## Gestor
 
 ###  Atributos
 
-- id
+- id: Identificador único do utilizador.
 
-- nome
+- nome: Nome do utilizador.
   
-- email
+- email: Endereço de e-mail.
  
-- senha
-
-- cargo
-  
-- credenciais:
+- senha: Senha para acesso.
  
-###  Operações
+###   Operações
 
-- autenticar
+- autenticar: Valida as credenciais para permitir o acesso ao sistema.
 
-- reservar
+- reservar: Permite ao utilizador fazer uma reserva.
 
-- consultarAvaliação
+- consultarAvaliação: Exibe avaliações das estadias e o utilizador que a registou.
 
-- registar
+- registar: Regista novo utilizador.
 
-- criarQuarto
+- criarQuarto: Adiciona um novo quarto ao sistema, especificando atributos.
 
-- removerQuarto
+- removerQuarto: Remove permanentemente um quarto do sistema.
 
-- editarQuarto
+- editarQuarto: Permite alterar os atributos de um quarto já existente
 
 
 
@@ -117,53 +117,53 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 ###  Atributos
 
-- Utilizador
+- Utilizador: Lista dos utilizadores registados.
 
 
 ## Reserva
 
 ###  Atributos
 
-- id: int 
+- id: Identificador único da reserva.
 
-- dataInicio: 
+- dataInicio: Data de início da reserva.
 
-- dataFim: 
+- dataFim: Data final da reserva.
 
-- status: 
+- status: Estado atual da reserva.
 
-- quartos: 
+- quartos: Lista de quartos reservados.
 
-- hóspedes: 
+- hóspedes: Lista de hóspedes associados à reserva.
 
 
 ## Quarto
 
 ###  Atributos
 
-- id:
+- id: Identificador do quarto.
 
-- capacidade:
+- capacidade: Quantidade máxima de ocupantes.
 
-- numCamas:
+- numCamas: Número de camas no quarto.
 
-- tipoVista: 
+- tipoVista: Tipo de vista (por exemplo serra ou mar).
 
-- cozinha: 
+- cozinha: Indica se há cozinha.
 
-- numBanheiros: 
+- numWC: Número de casas de banho disponíveis.
 
-- varanda: 
+- varanda: Indica se há varanda.
 
-- manutenção:
+- manutenção: Informações do estado de manutenção do quarto.
 
--disponível: 
+- Disponível: Indica se o quarto está disponível.
 
 ###  operações
 
-- verificarDisponibilidade
+- verificarDisponibilidade: Indica se o quarto está disponível para reservas.
 
-- sugerirQuarto
+- sugerirQuarto: Sugere quartos adequados com base nos critérios do utilizador.
 
 
 
@@ -171,7 +171,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 ###  Atributos
 
--Quarto
+- Quarto: Lista de quartos.
 
 
 
@@ -179,52 +179,52 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 ###  Atributos
 
-- id:
+- id: Identificador único da manutenção.
 
-- tipo: 
+- tipo: Tipo de manutenção.
 
-- descrição: 
+- descrição: Descrição da manutenção.
 
-- data: 
+- data: Data em que a manutenção foi concluida.
 
-- realizada:
+- realizada: Indica se a manutenção foi concluída.
 
 
 ## Lista de manutenções
 
 ###  Atributos
 
--Manutenção:
+- Manutenção: Lista de manutenções concluidas.
 
 
 ## Estadia
 
 ###  Atributos
 
-- avaliação: 
+- avaliação: Avaliação associada a esta estadia.
 
-- ocorrencia:
+- ocorrencia: Ocorrencias associadas a esta estadia.
 
-- prazo:
+- prazo: Indica quantos dias passaram desde que a estadia acabou.
 
 ###  Operações
 
-- registrarOcorrencia
+- registrarOcorrencia: Permite adicionar uma ocorrência relacionada à estadia.
 
 ## Avaliação
 
 ###  Atributos
 
-- id: 
+- id: Identificador único da avaliação.
 
-- comentário:
+- comentário: Texto contendo a opinião do hóspede.
 
 
 ## Lista de avaliações
 
 ###  Atributos
 
--Avaliação: list
+- Avaliação: Lista de avaliações.
 
 
 
@@ -232,21 +232,22 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 ###  Atributos
 
-- id: 
+- id: : Identificador único da ocorrência.
 
-- descrição: 
+- descrição: Detalhes da ocorrencia.
 
-- data: 
+- data: Data em que ocorreu.
 
 
 ## Historico de ocorrencias
 
 ###  Atributos
 
--Ocorrencia: 
+- Ocorrencia: Lista de ocorrencias.
 
 
 
 
 
-[Diagrama classe.pdf](https://github.com/user-attachments/files/18158165/Diagrama.classe.pdf)
+[Diagrama classe.pdf](https://github.com/user-attachments/files/18158346/Diagrama.classe.pdf)
+
