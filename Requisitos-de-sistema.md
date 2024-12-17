@@ -1,5 +1,5 @@
 
-Nesta pagina descrevemos todas as funcionalidades do sistema
+Nesta pagina descrevemos todas as funcionalidades do sistema.
 
 # Requisitos funcionais
 
