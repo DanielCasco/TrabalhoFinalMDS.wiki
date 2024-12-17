@@ -16,4 +16,11 @@ Para isto, foram escritos requisitos tanto de utilizador como de sistemas e diag
 
 ## Decisões Tomadas
 
+Aqui descrevemos algumas das decisões tomadas em relação a certas partes menos claras do trabalho. Por exemplo:
+
+- O utilizador ao tentar reservar um quarto terá que inserir certos dados desejados e o programa demonstrará os quartos que tenham esses atributos.
+
+- Quando o utilizador estiver a procurar quartos para reservar, o sistema apenas mostra aqueles que estejam disponíveis.
+
+
 ## Conslusão
