@@ -22,5 +22,8 @@ Aqui descrevemos algumas das decisões tomadas em relação a certas partes meno
 
 - Quando o utilizador estiver a procurar quartos para reservar, o sistema apenas mostra aqueles que estejam disponíveis.
 
+- Cada ocorrência fica associado a um hóspede e os funcionários podem pesquisar na lista quais ocorrências estão associadas certo hóspede.
+
+- Apenas os funcionários/gestores têm acesso ao historico de ocorrências.
 
 ## Conslusão
