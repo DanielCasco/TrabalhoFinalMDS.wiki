@@ -11,8 +11,8 @@ Para isto, foram escritos requisitos tanto de utilizador como de sistemas e diag
 * [Classes](https://github.com/DanielCasco/TrabalhoFinalMDS/wiki/Classes)
 * [Requisitos de Sistema](https://github.com/DanielCasco/TrabalhoFinalMDS/wiki/Requisitos-de-sistema)
 * [Requisitos de Utilizador](https://github.com/DanielCasco/TrabalhoFinalMDS/wiki/Requisitos-de-utilizador)
-* [Sequências]([https://github.com/DanielCasco/TrabalhoFinalMDS/wiki/Sequências]
-* [Use Cases](https://github.com/DanielCasco/TrabalhoFinalMDS/wiki/Use-Cases]
+* [Sequências](https://github.com/DanielCasco/TrabalhoFinalMDS/wiki/Sequências)
+* [Use Cases](https://github.com/DanielCasco/TrabalhoFinalMDS/wiki/Use-Cases)
 
 ## Decisões Tomadas
 
