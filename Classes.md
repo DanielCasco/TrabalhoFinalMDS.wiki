@@ -1,4 +1,4 @@
-Aqui descrevemos as classes definidas, indicando para cada uma delas os atributos e operações que lhes foram atribuidas. Descrevendo brevemente cada uma delas
+Aqui descrevemos as classes definidas, indicando para cada uma delas os atributos e operações que lhes foram atribuidas. Descrevendo brevemente cada uma delas.
 
 ## Utilizador
 
