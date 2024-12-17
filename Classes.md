@@ -44,9 +44,9 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 - registar: Regista novo utilizador.
 
-- avaliarEstadia
+- avaliarEstadia: Permite ao hóspede avaliar sua experiência.
 
-- consultarStatusReserva
+- consultarStatusReserva: Verifica o status atual das reservas feitas.
 
 
 
