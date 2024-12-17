@@ -134,11 +134,13 @@ Nesta página encontra-se os Use Cases identificados. Para simplicidade, estão 
 
             1-utilizador faz login no sistema.
 
+            2-utilizador insere atributos desejados para um quarto e datas da reserva.
+
             2-utilizador seleciona "listar quartos disponíveis".
 
-            3-Sistema exibe a lista atualizada de quartos e dá uma sugestões.
+            3-Sistema exibe a lista atualizada de quartos com os atributos e dá uma sugestão.
 
-            4-utilizador seleciona quartos para reservar e data.
+            4-utilizador seleciona quartos para reservar.
 
             5-Sistema cria reserva por confirmar.
 
@@ -149,4 +151,5 @@ Nesta página encontra-se os Use Cases identificados. Para simplicidade, estão 
                1-Sistema confirma reserva.
 
         
-Diagrama de Use Cases: [Use.Cases.pdf](https://github.com/user-attachments/files/18157842/Use.Cases.pdf)
+Diagrama de Use Cases: [Use cases.pdf](https://github.com/user-attachments/files/18172008/Use.cases.pdf)
+
