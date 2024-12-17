@@ -1,4 +1,4 @@
-Nesta página encontra-se os Use Cases identificados. Para simplicidade, estão separados pelo ator principal associado a cada caso apesar de certos casos poderem ser utilizados por mais que um tipo de utilizador. No fim da página encontra-se o diagrama dos ditos Use Cases.
+Nesta página encontra-se os Use Cases identificados. Para simplicidade, estão separados pelo ator principal associado a cada caso apesar de certos casos poderem ser utilizados por mais que um tipo de utilizador. No fim da página encontra-se o diagrama dos ditos Use Cases
 
 ### Main actor: Gestor   
 
