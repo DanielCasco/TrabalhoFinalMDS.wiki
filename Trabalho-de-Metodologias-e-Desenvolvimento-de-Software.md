@@ -26,4 +26,6 @@ Aqui descrevemos algumas das decisões tomadas em relação a certas partes meno
 
 - Apenas os funcionários/gestores têm acesso ao historico de ocorrências.
 
-## Conslusão
+- Os funcionários/gestores podem procurar o id de um hóspede dentro da lista de ocorrências para ver a quais este está associado.
+
+- Para verificar se o hóspede pode avaliar uma estadia implementou-se uma variável prazo que verifica se já passaram mais que 30 dias desde o fim da estadia.
