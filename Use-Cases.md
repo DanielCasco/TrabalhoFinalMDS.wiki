@@ -88,6 +88,22 @@ Nesta página encontra-se os Use Cases identificados. Para simplicidade, estão 
 
             3-Sistema apresenta a lista de reservas.
 
+        . Consultar historico de hóspede
+
+            1-utilizador faz login no sistema.
+
+            2-utilizador seleciona "consultar ocorrências".
+
+            3-Sistema apresenta a lista de ocorrências.
+
+            4-utilizador seleciona "mostrar historico de hóspede".
+
+            5-utilizador insere id do hóspede.
+
+            6-Sistema mostra ocorrências associadas a esse hóspede.
+
+
+
 ### Main actor: Hóspedes  
 
     Main Success Scenarios:   
@@ -151,5 +167,5 @@ Nesta página encontra-se os Use Cases identificados. Para simplicidade, estão 
                1-Sistema confirma reserva.
 
         
-Diagrama de Use Cases: [Use cases.pdf](https://github.com/user-attachments/files/18172008/Use.cases.pdf)
+Diagrama de Use Cases: [Use case.pdf](https://github.com/user-attachments/files/18172093/Use.case.pdf)
 
