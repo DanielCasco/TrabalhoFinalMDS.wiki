@@ -249,5 +249,7 @@ Aqui descrevemos as classes definidas, indicando para cada uma delas os atributo
 
 
 
-[Diagrama classe.pdf](https://github.com/user-attachments/files/18158346/Diagrama.classe.pdf)
 
+
+
+![Diagrama classe](https://github.com/user-attachments/assets/569007cc-01a8-4c27-8dd9-387e5477bfe9)
